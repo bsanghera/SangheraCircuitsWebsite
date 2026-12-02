@@ -1,108 +1,88 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="description" content="Sanghera Systems - High Performance Hardware Engineering" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SANGHERA SYSTEMS | HARDWARE</title>
-  
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
-  
-  <link rel="stylesheet" href="css/style.css" />
-</head>
-<body>
+  <head>
+    <style data-vite-theme="" data-inject-first="">:root {
+      --background: 240 10% 3.9%;
+--foreground: 0 0% 98%;
+--muted: 240 3.7% 15.9%;
+--muted-foreground: 240 5% 64.9%;
+--popover: 240 10% 3.9%;
+--popover-foreground: 0 0% 98%;
+--card: 240 10% 3.9%;
+--card-foreground: 0 0% 98%;
+--border: 240 3.7% 15.9%;
+--input: 240 3.7% 15.9%;
+--primary: 51 100% 52%;
+--primary-foreground: 49 99% 9%;
+--secondary: 240 3.7% 15.9%;
+--secondary-foreground: 0 0% 98%;
+--accent: 240 3.7% 15.9%;
+--accent-foreground: 0 0% 98%;
+--destructive: 0 62.8% 30.6%;
+--destructive-foreground: 0 0% 98%;
+--ring: 240 4.9% 83.9%;
+--radius: 0.375rem;
+  }
+  .light {
+      --background: 0 0% 100%;
+--foreground: 20 14.3% 4.1%;
+--muted: 60 4.8% 95.9%;
+--muted-foreground: 25 5.3% 44.7%;
+--popover: 0 0% 100%;
+--popover-foreground: 20 14.3% 4.1%;
+--card: 0 0% 100%;
+--card-foreground: 20 14.3% 4.1%;
+--border: 20 5.9% 90%;
+--input: 20 5.9% 90%;
+--primary: 51 100% 52%;
+--primary-foreground: 49 99% 9%;
+--secondary: 60 4.8% 95.9%;
+--secondary-foreground: 24 9.8% 10%;
+--accent: 60 4.8% 95.9%;
+--accent-foreground: 24 9.8% 10%;
+--destructive: 0 84.2% 60.2%;
+--destructive-foreground: 60 9.1% 97.8%;
+--ring: 20 14.3% 4.1%;
+--radius: 0.375rem;
+  }</style>
 
-<header>
-  <div class="logo">
-    <h1><a href="index.html">SANGHERA_SYSTEMS_INC.</a></h1>
-  </div>
-  <nav>
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="services.html">Services</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </nav>
-</header>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Baldeep Sanghera · Analog, Mixed-Signal & Optoelectronic Hardware Design</title>
+    <meta
+      name="description"
+      content="Sanghera Systems & Circuits: hardware design by Baldeep Sanghera. Analog and optical front ends, low-noise power, PCB layout, FPGA data acquisition and mixed-signal IC blocks, from architecture through EVT, SIT and documentation."
+    />
+    <meta name="theme-color" content="#0B0C0E" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
-  <section class="hero">
-    <div class="hero-bg"></div>
-    
-    <div class="hero-content">
-      <!-- <h2>BUILDING</h2> -->
-      <h1>DESIGNING</h1>
-      <h2>HARDWARE THAT PERFROMS.</h2>
-      
-      <p>// PRECISION CIRCUITS. SCALABLE SYSTEMS. ZERO COMPROMISE.</p>
-      
-      <a href="contact.html" class="btn-primary">Initiate Project</a>
-    </div>
-  </section>
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Baldeep Sanghera · Signal over noise." />
+    <meta
+      property="og:description"
+      content="Analog, mixed-signal and optoelectronic hardware, from transistor-level silicon to validated, documented systems."
+    />
+    <meta name="twitter:card" content="summary" />
 
-  <div class="marquee-wrapper">
-    <div class="marquee-content">
-      <span>Optoelectronics</span> /// 
-      <span>FPGA Development</span> /// 
-      <span>Analog Circuit Design</span> /// 
-      <span>Power Electronics</span> /// 
-      <span>Circuit Debug</span> /// 
-      <span>Analog IC Design Experience</span> /// 
-      <span>System Debug</span> /// 
-      <span>Low Noise Design</span> /// 
-      <span>PCB Layout</span> /// 
-      <span>FPGA Development</span> /// 
-      <span>0201 level soldering</span> /// 
-      <span>Altium Designer</span> /// 
-      <span>Complete Lab setup</span> /// 
-      <span>EMC/ESD and regulatory testing</span> /// 
-    </div>
-  </div>
+    <!-- Google Analytics (carried over from the previous site) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-K8DCBQ6C17"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      gtag("js", new Date());
+      gtag("config", "G-K8DCBQ6C17");
+    </script>
 
-  <main>
-    <section class="services-section container">
-      <div class="grid-header">
-        <h3>SYSTEM ARCHITECTURE</h3>
-        <p>Full-stack hardware engineering from silicon to chassis.</p>
-      </div>
-
-      <div class="grid">
-        <div class="card">
-          <h4>00. CONSULTING</h4>
-          <p>Circuit design, design reviews, failure analysis, and architectural guidance. We act as your engineering partner to solve critical hardware bottlenecks.</p>
-        </div>
-        <div class="card">
-          <h4>01. PCB DESIGN</h4>
-          <p>Complex multi-layer board layouts focusing on low noise design, digital signal integrity, and thermal management. We design for manufacturability (DFM) from day one.</p>
-        </div>
-        
-        <div class="card">
-          <h4>02. FIRMWARE</h4>
-          <p>From RTL design to timing closure. We engineer custom IP cores, and digital signal processing logic using various FPGAs. We specialize in maximizing resource utilization for real-time performance.</p>
-        </div>
-        
-        <div class="card">
-          <h4>03. PROTOTYPING</h4>
-          <p>Rapid iteration cycles. We manage the fabrication and assembly process to get revision A hardware in your hands fast for validation and testing.</p>
-        </div>
-
-        <div class="card">
-          <h4>04. DEBUG & FORENSICS</h4>
-          <p>System-level troubleshooting and hardware validation. We identify bottlenecks in complex mixed-signal chains, resolve EMI/EMC compliance failures, and debug intermittent firmware/hardware race conditions using advanced logic analysis.</p>
-        </div>
-
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container">
-      <p>SANGHERA SYSTEMS & CIRCUITS INC. © 2022</p>
-      <p style="margin-top: 10px; opacity: 0.5;">DESIGNED FOR PERFORMANCE</p>
-    </div>
-  </footer>
-
-</body>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/assets/index-DaPpUysS.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DYUHGvuG.css">
+  </head>
+  <body class="grain">
+    <div id="root"></div>
+  </body>
 </html>
